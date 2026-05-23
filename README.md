@@ -109,6 +109,27 @@ http://127.0.0.1:8000/docs
 ```
 
 ---
+---
+
+# Screenshots
+
+## Swagger API Documentation
+
+![Swagger Docs](screenshots/swagger-docs.png)
+
+---
+
+## Create Enquiry API
+
+![Create Enquiry](screenshots/create-enquiry.png)
+
+---
+
+## Enquiry History with Async SOP Processing
+
+![Enquiry History](screenshots/enquiry-history.png)
+
+---
 
 # API Endpoints
 
