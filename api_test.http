@@ -1,0 +1,36 @@
+### Health Check
+GET http://127.0.0.1:8000/health
+
+
+### Create Enquiry
+POST http://127.0.0.1:8000/enquiry
+Content-Type: application/json
+
+{
+  "customer_name": "Sarah M.",
+  "channel": "whatsapp",
+  "message": "I need pricing information"
+}
+
+
+### Get Enquiry History
+GET http://127.0.0.1:8000/enquiry/REPLACE_ENQUIRY_ID/history
+
+
+### Schedule Follow-up
+POST http://127.0.0.1:8000/enquiry/REPLACE_ENQUIRY_ID/follow-up
+Content-Type: application/json
+
+{
+  "delay_minutes": 30,
+  "message_template": "Following up regarding your enquiry."
+}
+
+
+### Escalate Enquiry
+POST http://127.0.0.1:8000/enquiry/REPLACE_ENQUIRY_ID/escalate
+Content-Type: application/json
+
+{
+  "reason": "Customer requested human support"
+}
